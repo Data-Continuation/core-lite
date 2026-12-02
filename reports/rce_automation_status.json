@@ -3,7 +3,7 @@
   "event": "push",
   "manual_actions_required": [],
   "next_goal_candidate": "RCE-P0-006 sandbox custody and supersession ledger",
-  "observed_at": "2026-12-02T02:34:48.335643+00:00",
+  "observed_at": "2026-12-02T02:48:54.652106+00:00",
   "rce_p0_001": {
     "receipt": "receipts/rce_p0_001_authoritative_validation.json",
     "status": "COMPLETE"
@@ -32,8 +32,8 @@
   "ref": "refs/heads/main",
   "repository": "Data-Continuation/core-lite",
   "run_attempt": "1",
-  "run_id": "46796104206",
+  "run_id": "46797857380",
   "run_number": "78",
   "schema": "stegverse.rce.automation_status.v1",
-  "source_commit_sha": "6f75bf134fb944b3b7c855a958c407aea20643ac"
+  "source_commit_sha": "598ac28b3a05799ed0a8cb120d6cd84bb308b696"
 }
