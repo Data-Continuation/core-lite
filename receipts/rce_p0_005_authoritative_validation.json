@@ -1,24 +1,24 @@
 {
   "authoritative_completion_evidence": true,
-  "commit_sha": "b533af501f63799a9336cbb3cc63d6428083c06e",
+  "commit_sha": "79384f48ef8f3a66d321e3f76be54b505232874d",
   "decision": "STAGED_CANDIDATE_EVIDENCE",
-  "event": "schedule",
+  "event": "workflow_run",
   "external_destination_mutation_performed": false,
   "manual_actions_required": [],
-  "observed_at": "2026-12-02T05:44:49.961498+00:00",
+  "observed_at": "2026-12-02T06:42:28.069326+00:00",
   "outcomes": {
     "focused_tests": "success",
     "sandbox_staging": "success"
   },
   "production_destination_allowed": false,
-  "receipt_id": "rce-p0-005-github-actions-46819337415-1",
+  "receipt_id": "rce-p0-005-github-actions-46826715300-1",
   "ref": "refs/heads/main",
   "repository": "Data-Continuation/core-lite",
   "run_attempt": "1",
-  "run_id": "46819337415",
+  "run_id": "46826715300",
   "sandbox_only": true,
   "schema": "stegverse.validation.receipt.v1",
-  "staging_manifest_sha256": "c0037165290930365e57e7529b65df44aadd03f645ca5c60c73209ce7c55c224",
+  "staging_manifest_sha256": "2ceed5857628c1d98e061e26a4fca9b7966bee83303cb655014382b55438c741",
   "task_id": "RCE-P0-005",
   "validation_class": "GITHUB_ACTIONS_AUTHORITATIVE_SANDBOX_STAGING"
 }
