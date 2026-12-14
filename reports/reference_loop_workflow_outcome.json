@@ -1,7 +1,7 @@
 {
-  "event_name": "workflow_run",
-  "generated_at": "2026-12-14T07:38:20+00:00",
+  "event_name": "schedule",
+  "generated_at": "2026-12-14T07:49:18+00:00",
   "reference_loop_outcome": "success",
-  "run_id": 49236855929,
-  "source_sha": "26be9f7e9df05ec492089fb1367faaea58ad5515"
+  "run_id": 49238442759,
+  "source_sha": "f195ac68f73e4184ecc8f448b55a97b79731415d"
 }
