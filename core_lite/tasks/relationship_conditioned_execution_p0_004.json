@@ -22,7 +22,7 @@
     "workflow_persists_report_receipt_and_task_state": true
   },
   "blocked_by": [],
-  "completed_at": "2026-12-23T14:23:03.965638+00:00",
+  "completed_at": "2026-12-23T15:21:43.697183+00:00",
   "goal": "Independently reconstruct the sandbox-only RCE package from canonical sources, compare it byte-for-byte with the committed package, and emit an automated candidate-intake decision without mutating a destination.",
   "invariants": [
     "independent_reconstruction",
@@ -70,9 +70,9 @@
   "validation": {
     "status": "PASS",
     "workflow": ".github/workflows/rce-p0-004-validation.yml",
-    "authoritative_run_id": 51355000298,
-    "authoritative_run_number": 2482,
-    "authoritative_run_commit": "09c760fdf960be63ce1871606b9a749819a95b02",
+    "authoritative_run_id": 51367497522,
+    "authoritative_run_number": 2483,
+    "authoritative_run_commit": "d7007626b1426be9be2a553374ba2077d947ee7e",
     "authoritative_receipt": "receipts/rce_p0_004_authoritative_validation.json",
     "authoritative_completion_evidence": true,
     "decision": "ALLOW_CANDIDATE_INTAKE",
