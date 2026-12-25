@@ -117,6 +117,8 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
+          # A queued run must start from the state the run before it saved, not from the commit that triggered it.
+          ref: ${{ github.ref_name }}
           fetch-depth: 0
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -127,15 +129,16 @@ jobs:
       - name: Run one repository-local closure cycle
         id: reference_loop
         continue-on-error: true
-        run: python tools/run_reference_loop.py
+        # Receipts record GITHUB_SHA, so it must name the commit that was checked out.
+        run: GITHUB_SHA="$(git rev-parse HEAD)" python tools/run_reference_loop.py
       - name: Record workflow outcome
         if: ${{ always() }}
         env:
           REFERENCE_LOOP_OUTCOME: ${{ steps.reference_loop.outcome }}
           EVENT_NAME: ${{ github.event_name }}
-          SOURCE_SHA: ${{ github.sha }}
           RUN_ID: ${{ github.run_id }}
         run: |
+          export SOURCE_SHA="$(git rev-parse HEAD)"
           python - <<'PY'
           import json, os
           from datetime import datetime, UTC
