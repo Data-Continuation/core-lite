@@ -7,7 +7,7 @@
     "task_id": "RCE-P0-004"
   },
   "blocked_by": [],
-  "completed_at": "2026-12-27T09:39:20.358384+00:00",
+  "completed_at": "2026-12-27T10:21:31.519856+00:00",
   "goal": "Stage only the independently reconstructed, validated candidate package into a non-production sandbox intake path and emit chained staging evidence without destination or production mutation.",
   "invariants": [
     "sandbox_only",
@@ -52,9 +52,9 @@
   "validation": {
     "status": "PASS",
     "workflow": ".github/workflows/rce-p0-005-sandbox-staging.yml",
-    "authoritative_run_id": 52089358816,
-    "authoritative_run_number": 5157,
-    "authoritative_run_commit": "2fb2974074e78659a9f80bd925e548924f52008e",
+    "authoritative_run_id": 52094144468,
+    "authoritative_run_number": 5158,
+    "authoritative_run_commit": "38fd68db46f5674434d605ef2449a396c5ffbdff",
     "authoritative_receipt": "receipts/rce_p0_005_authoritative_validation.json",
     "authoritative_completion_evidence": true,
     "manual_actions_required": []
