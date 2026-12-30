@@ -31,7 +31,7 @@
   "source_package_id": "relationship-conditioned-execution",
   "source_package_version": "1.0.0-sandbox-candidate",
   "source_receipt": "receipts/rce_p0_004_authoritative_validation.json",
-  "source_receipt_sha256": "7481e963ae784250aac6ca412d1337ac01a755580c0cf91fad742b446e30d898",
+  "source_receipt_sha256": "295ddf9db52b906a317bb093dd33b57dfdb316f176790dc075f9f27cedbca1c8",
   "source_task": "RCE-P0-004",
   "task_id": "RCE-P0-005"
 }
